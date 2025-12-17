@@ -164,21 +164,21 @@ Password: admin
 ## 🖼️ ShowCase
 
 ### Homepage
-![Homepage](asset\showcase\hompageGIF.gif)
+<img src="asset/showcase/hompageGIF.gif" alt="Homepage" class="full-img">
 Modern and responsive government homepage using the GovSiteX premium template.
 
 ### Admin Dashboard
-![Admin Dashboard](asset\showcase\admindashboard.gif)
+<img src="asset\showcase\admindashboard.gif" alt="Admin Dashboard" class="full-img">
 Centralized admin panel for managing content, users, and public services.
 
 ### News Management
-![News Management](asset\showcase\news-management.gif)
+<img src="asset\showcase\news-management.gif" alt="News Management" class="full-img">
 Create, edit, and publish government news with categories and tags.
 
 ### Events & Agenda
-![Agenda Management](asset\showcase\agenda-management.gif)
+<img src="asset\showcase\agenda-management.gif" alt="Agenda Management" class="full-img">
 Manage official events and public agendas in a structured format.
 
 ### Media Gallery
-![Gallery Module](asset\showcase\gallery-module.gif)
+<img src="asset\showcase\gallery-module.gif" alt="Gallery Module" class="full-img">
 Image gallery and album management for public documentation.
